@@ -1,0 +1,1225 @@
+{
+  "archive_sha256": "f8b5478519e9edb40da2f6a39d396350f6beefa1d90c49e63c8a0b59c0962a24",
+  "diagnostics": {
+    "lists-110001": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 167
+        }
+      }
+    },
+    "lists-110002": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 220
+        }
+      }
+    },
+    "lists-110003": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 218
+        }
+      }
+    },
+    "lists-110004": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 197
+        }
+      }
+    },
+    "lists-110005": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 188
+        }
+      }
+    },
+    "lists-110006": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 197
+        }
+      }
+    },
+    "lists-110007": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 183
+        }
+      }
+    },
+    "lists-110008": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 123
+        }
+      }
+    },
+    "lists-110009": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 195
+        }
+      }
+    },
+    "lists-110010": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 104
+        }
+      }
+    },
+    "lists-110011": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 53
+        }
+      }
+    },
+    "lists-110012": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 152
+        }
+      }
+    },
+    "lists-110013": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 126
+        }
+      }
+    },
+    "lists-110014": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 185
+        }
+      }
+    },
+    "lists-110015": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 151
+        }
+      }
+    },
+    "lists-110016": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 214
+        }
+      }
+    },
+    "lists-110017": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 201
+        }
+      }
+    },
+    "lists-110018": {
+      "schedules": {
+        "early": {
+          "at": 3
+        },
+        "late": {
+          "at": 217
+        },
+        "mixed": {
+          "at": 150
+        }
+      }
+    },
+    "lists-110019": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 116
+        }
+      }
+    },
+    "lists-110020": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 52
+        }
+      }
+    },
+    "lists-110021": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 181
+        }
+      }
+    },
+    "lists-110022": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 151
+        }
+      }
+    },
+    "lists-110023": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 160
+        }
+      }
+    },
+    "lists-110024": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 128
+        }
+      }
+    },
+    "lists-110025": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 158
+        }
+      }
+    },
+    "lists-110026": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 167
+        }
+      }
+    },
+    "lists-110027": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 181
+        }
+      }
+    },
+    "lists-110028": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 182
+        }
+      }
+    },
+    "lists-110029": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 127
+        }
+      }
+    },
+    "lists-110030": {
+      "schedules": {
+        "early": {
+          "at": 5
+        },
+        "late": {
+          "at": 219
+        },
+        "mixed": {
+          "at": 167
+        }
+      }
+    },
+    "lists-110031": {
+      "schedules": {
+        "early": {
+          "at": 4
+        },
+        "late": {
+          "at": 218
+        },
+        "mixed": {
+          "at": 124
+        }
+      }
+    },
+    "lists-110032": {
+      "schedules": {
+        "early": {
+          "at": 6
+        },
+        "late": {
+          "at": 220
+        },
+        "mixed": {
+          "at": 139
+        }
+      }
+    },
+    "scan-310001": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1641532182693481e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 5.820766091346741e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310002": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 9.313225746154785e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1920928955078125e-07,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.0954757928848267e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 5.820766091346741e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310003": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.7939677238464355e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.3969838619232178e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 9.313225746154785e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310004": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.7462298274040222e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1641532182693481e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310005": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.3969838619232178e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310006": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.7462298274040222e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.7462298274040222e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1641532182693481e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310007": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.3969838619232178e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.3655745685100555e-11,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310008": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.280568540096283e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310009": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.4551915228366852e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.9103830456733704e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310010": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 0.9596977329974812,
+            "max_train_probability_error": 1.1641532182693481e-10,
+            "paired": 0.4596977329974811,
+            "transfer": 0.4596977329974811
+          },
+          "exception": {
+            "exception": 0.9596977329974812,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 0.9596977329974812,
+            "max_train_probability_error": 5.820766091346741e-10,
+            "paired": 0.4596977329974811,
+            "transfer": 0.4596977329974811
+          },
+          "exception": {
+            "exception": 0.9596977329974812,
+            "max_train_probability_error": 2.3283064365386963e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310011": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.0477378964424133e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310012": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1920928955078125e-07,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.6298145055770874e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310013": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.7939677238464355e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310014": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.7462298274040222e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.259629011154175e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1641532182693481e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310015": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.862645149230957e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310016": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.0477378964424133e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.3969838619232178e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310017": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310018": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.725290298461914e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.0477378964424133e-09,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 9.313225746154785e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310019": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.3969838619232178e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310020": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.9103830456733704e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 9.313225746154785e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310021": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.9103830456733704e-11,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.7939677238464355e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.0954757928848267e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310022": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 0.0,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310023": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 4.656612873077393e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 2.3283064365386963e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 1.1641532182693481e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    },
+    "scan-310024": {
+      "lookup_exact": 1.0,
+      "probe": {
+        "early": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.4924596548080444e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 3.259629011154175e-09,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        },
+        "mixed": {
+          "bare": {
+            "exception": 1.0,
+            "max_train_probability_error": 6.984919309616089e-10,
+            "paired": 1.0,
+            "transfer": 1.0
+          },
+          "exception": {
+            "exception": 1.0,
+            "max_train_probability_error": 9.313225746154785e-10,
+            "paired": 0.0,
+            "transfer": 0.0
+          }
+        }
+      }
+    }
+  },
+  "environment": {
+    "cuda": "13.0",
+    "cudnn": 92700,
+    "deterministic": "warn_only",
+    "gpu": "Tesla T4",
+    "numpy": "2.1.3",
+    "python": "3.13.16",
+    "tf32": false,
+    "torch": "2.11.0+cu130",
+    "workers": 2
+  },
+  "study_id": "1ba21055f3e8694fabf884e36d185d7fad931413715f3ba848f81853430ae83d"
+}

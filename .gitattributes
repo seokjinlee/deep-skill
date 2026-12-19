@@ -1,0 +1,4 @@
+* text=auto eol=lf
+runtime/** -text
+*.npz binary
+*.pdf binary

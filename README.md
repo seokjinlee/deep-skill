@@ -1,6 +1,6 @@
 # When Does Prerequisite Practice Help?
 
-**Structural Priors and Compositional Generalisation** · Seok Jin Lee · [Paper](paper/Skill_Depth.pdf)
+**Structural Priors and Compositional Generalisation** · Seok Jin Lee · [Paper](DeepSkill.pdf)
 
 Which earlier tasks help a learner solve a new composition? The answer depends on how the learner represents intermediate results. This repository contains the final three experiments, the measurements for all 1,360 fits, and the evidence needed to inspect the main findings.
 

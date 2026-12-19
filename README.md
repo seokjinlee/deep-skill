@@ -90,16 +90,3 @@ python analysis/rescore.py --results runs/rebuilt
 ```
 
 The original run used Python 3.13.16, NumPy 2.1.3, PyTorch 2.11.0 with CUDA 13.0 and two Tesla T4 GPUs. Determinism warnings were enabled and TF32 was disabled. The published checkpoint analyses use the archived weights. The specific certificate is a property of one fitted model and need not recur after retraining.
-
-## Build the paper
-
-Use a TeX distribution with pdfLaTeX, BibTeX, TikZ, Times and the standard LaTeX extra packages. The unmodified NeurIPS 2026 style is included. The preprint uses linked reference titles. The figure generator reads the released measurements.
-
-```sh
-python paper/figure.py
-cd paper
-pdflatex main
-bibtex main
-pdflatex main
-pdflatex main
-```
